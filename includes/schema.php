@@ -46,7 +46,9 @@ function nknm_tool_json_ld( $data ) {
 	$url  = get_permalink( $post );
 
 	// List pages such as "Nicknames for Boyfriend" embed a tool but are articles: leave them alone.
-	if ( false === stripos( get_the_title( $post ), 'generator' ) && ! is_front_page() && 'discord-usernames' !== $post->post_name ) {
+	// Tool pages whose title has no "generator" in it are listed here.
+	$tool_pages = array( 'discord-usernames', 'name-combiner' );
+	if ( false === stripos( get_the_title( $post ), 'generator' ) && ! is_front_page() && ! in_array( $post->post_name, $tool_pages, true ) ) {
 		return $data;
 	}
 
