@@ -1,0 +1,195 @@
+/* Nicknamerly — villain name generator word lists. Archetype parts plus one-line villain hooks. */
+window.NKNM_DATA = window.NKNM_DATA || {};
+(function () {
+	var w = function (s) { return s.split(' '); };
+	window.NKNM_DATA.villain = {
+		first: {
+			f: w('Evelyn Vivienne Celeste Margot Ingrid Odessa Imogen Helena Seraphine Lucinda Cordelia Rowena Delphine Mirabel Esme Livia Octavia Isolde Viola Sabine'),
+			m: w('Silas Victor Julian Lucian Magnus Cassius Edmund Ambrose Felix Lazarus Mortimer Alistair Thaddeus Corwin Damon Roderick Ezra August Leopold Gideon')
+		},
+		last: w('Vexley Morrow Kade Thorne Holloway Graves Strand Lorne Blackwood Ashcroft Calder Sable Corvin Rourke Ransom Locke Severin Crane Mercer Sloane Marlow Fontaine Calloway Ashford Blackwell Cross Vane Hollis Draven Whitlock'),
+		mastermind: {
+			t: { f: w('Doctor Professor Director Madame Minister Baroness'), m: w('Doctor Professor Director Chairman Minister Baron') },
+			e: w('Architect Puppeteer Curator Cartographer Surgeon Conductor Watchmaker Strategist Archivist Gardener Engineer Alchemist Chemist Librarian Clockmaker Tactician')
+		},
+		darklord: {
+			s: w('Mal Vor Zar Kel Mor Thra Vex Dra Gor Ul Xer Nyx Sar Bal Kra Vel Az Sol'),
+			e: { f: w('issa yra eth ova ith ara ys ena otha iel ira essa'), m: w('gath rax thor zul mos groth dred kar thul vor rok mar') },
+			t: { f: w('Lady Queen Empress Archon Matriarch Witch-Queen'), m: w('Lord King Emperor Archon Overlord Warlord') },
+			ep: w('Undying Hollow Eternal Unbound Devourer Merciless Forsaken Accursed Iron-Crowned Shadowborn Faceless Ashen Unforgiven Endless'),
+			of: ['Ash', 'Ruin', 'Thorns', 'the Pale Tower', 'the Black Keep', 'Shadows', 'Bones', 'the Ninth Night', 'Embers', 'Silence', 'the Drowned Throne', 'Cinders', 'the Last Winter', 'Ravens'],
+			adj: w('Ashen Hollow Black Iron Bone Shadow Thorn Nameless Sunless Obsidian Withered Starless'),
+			rule: { f: w('Queen Empress Witch Lady Sovereign'), m: w('King Emperor Tyrant Lord Sovereign') }
+		},
+		brute: {
+			a: w('Iron Bone Skull Steel Grim Stone Rust Gravel Tusk Brick Anvil Slab Granite Cinder'),
+			b: w('jaw crusher fist breaker hide back knuckle maw hammer grinder tooth splitter'),
+			the: w('Butcher Wrecker Bulldozer Grinder Ox Hammer Anvil Boulder Furnace Wall Landslide Battering-Ram Brute Avalanche'),
+			ep: w('Breaker Crusher Unbroken Mauler Wrecker Giant Ironhide Smasher'),
+			first: { f: w('Brunhild Helga Magda Ronda Greta Bertha Hilde Gunda'), m: w('Bruno Krug Gorm Brock Tank Bruiser Gunnar Moose') }
+		},
+		trickster: {
+			t: { f: w('Madame Miss Doctor Countess Lady'), m: w('Mister Doctor Professor Count Baron') },
+			n: w('Grin Mischief Jinx Hex Smiles Whisper Vanish Dice Tock Gloom Giggle Marbles Flicker Glee Sneer Tangle'),
+			the: w('Jester Magician Illusionist Mime Puppeteer Fox Masquerade Cardsharp Conjurer Pickpocket Ventriloquist'),
+			adj: w('Grinning Laughing Smiling Velvet Crooked Silver-Tongued Lucky Painted Whispering Giggling Sly Cheerful'),
+			noun: w('Fox Jack Jester Rook Magpie Cat Card Mask Coin Crow Ace Knave'),
+			ep: w('Sly Grinning Smiling Charming Two-Tongued Unseen Painted Crooked')
+		},
+		crimeboss: {
+			nick: ['Velvet', 'The Knife', 'Two-Coins', 'Silk', 'Smiles', 'The Shark', 'Ice', 'Diamond', 'Lucky', 'The Ghost', 'Ledger', 'Whisper', 'Gold', 'Saint', 'Razor', 'Snake Eyes', 'Quiet', 'The Fox', 'Ivory', 'Cufflinks'],
+			hand: w('Velvet Gilded Silent Iron Silver Quiet Crooked Golden Ivory Scarlet'),
+			obj: w('Hand Glove Ledger Crown Coin Ring Smile Rose Fist Key'),
+			rule: { f: w('Queen Widow Duchess Baroness'), m: w('King Baron Duke Boss') },
+			city: w('Harbor Dockside Uptown Riverside Downtown Northside Midtown Eastside')
+		},
+		super: {
+			t: { f: w('Doctor Baroness Countess General Madame Lady'), m: w('Doctor Baron Count General Mister Captain') },
+			adj: w('Toxic Black Crimson Dread Plague Void Night Grim Chaos Hex Rot Shadow Viper Scorch Atomic Rust Ruin Bleak'),
+			n: w('Fang Wraith Reaper Scourge Specter Plague Inferno Havoc Ruin Talon Serpent Locust Cobra Hex Blight Malice Vortex Rot Gloom Shard Nightshade Cinder Wrath'),
+			suf: { any: w('Prime Reaper Fiend Sovereign Overmind Incarnate'), f: w('Queen Empress Mistress Witch Countess'), m: w('King Emperor Master Baron Lord') }
+		},
+		hooks: {
+			mastermind: [
+				'Plans ten moves ahead and never raises their voice',
+				'Funds the hero\'s rivals just to watch them fight',
+				'Keeps a file on everyone who has ever said no',
+				'Lets you win small so you never see the big loss',
+				'Writes the rules, then waits for you to break one',
+				'Built the city\'s security system, then sold the keys',
+				'Never in the room when the plan goes off',
+				'Treats every person as a piece on a board',
+				'Has a backup plan for the backup plan',
+				'Believes the world would run better under their control',
+				'Hired the hero\'s mentor years ago',
+				'Leaves no fingerprints, only invoices',
+				'Turns allies into informants with one phone call',
+				'Smiles at funerals they arranged',
+				'Owns the company that makes the hero\'s gear',
+				'Has studied every one of the hero\'s mistakes',
+				'Wins elections without ever running',
+				'Hides the real plan inside a fake one',
+				'Knows your secret and is saving it for later',
+				'Collects rare clocks and rarer favors'
+			],
+			darklord: [
+				'Rose from a grave no one remembers digging',
+				'Wants the throne that was promised and then taken',
+				'Every kingdom they conquer goes silent',
+				'Bargained with something older than the gods',
+				'Their armies march only at night',
+				'Once a hero who saw too much of the world',
+				'Wears a crown forged from the swords of the fallen',
+				'Cannot die while their name is still spoken',
+				'Sends dreams instead of messengers',
+				'Wants to end the age of kings, starting with all of them',
+				'Burned their own name out of every history book',
+				'Rules from a tower that casts no shadow',
+				'Was born on the night the stars went out',
+				'Keeps the last free king in a cage of glass',
+				'Their voice can be heard in every mirror',
+				'Wants to unmake the world and build it again',
+				'Feeds on the fear of a whole kingdom',
+				'Was sealed away once and has had time to plan',
+				'Commands an army that was never alive',
+				'Offers mercy only to those who kneel first'
+			],
+			brute: [
+				'Settles every argument the short way',
+				'Was strong enough to leave, too loyal to do it',
+				'Has never lost a fight and never started one fair',
+				'The one the mastermind sends when talking fails',
+				'Walks through walls the slow way',
+				'Counts victories in broken doors',
+				'Speaks once a day and it is usually a threat',
+				'Owes a debt to the wrong person',
+				'Only stops when the boss says so',
+				'Grew up in the fighting pits and never really left',
+				'Carries the gate they tore off its hinges',
+				'Only takes orders from the one person they fear',
+				'Shrugs off arrows like rain',
+				'Was a champion before they were a monster',
+				'Breaks the chains, then the jailer',
+				'Never runs, never hides, never stops',
+				'Gets paid by the wall, not by the hour',
+				'Protects the boss like a loyal dog with teeth',
+				'Lost a fight once and has trained every day since',
+				'Remembers every face that laughed at them'
+			],
+			trickster: [
+				'Steals things just to prove they can',
+				'Leaves a playing card at every scene',
+				'Turns every heist into a show',
+				'Laughs at the wrong moment, every time',
+				'Swaps one small thing and watches the chaos spread',
+				'Never tells the same lie twice',
+				'Loves riddles but hates being solved',
+				'Wears a new face for every job',
+				'Picks the pockets of the people chasing them',
+				'Breaks the rules, then breaks the people who made them',
+				'Sends the hero a gift before every crime',
+				'Speaks only in questions',
+				'Has escaped every prison built to hold them',
+				'Lets the hero win, then reveals the real prize',
+				'Makes the city laugh before the lights go out',
+				'Trades secrets like playing cards',
+				'Hides a blade in every magic trick',
+				'Never wears the same disguise twice',
+				'Turns the hero\'s own plan against them',
+				'Thinks the whole world is a stage and wants the lead role'
+			],
+			crimeboss: [
+				'Owns half the docks and all of the judges',
+				'Never touches the money and never gets caught',
+				'Runs a flower shop as the cleanest front in town',
+				'Pays everyone well, which is what scares them',
+				'Remembers every favor and collects every one',
+				'Started as a runner and now owns the routes',
+				'Gives to charity every week, in cash',
+				'Has one rule: nobody talks',
+				'Treats the crew like family, for better or worse',
+				'Keeps the peace, as long as everyone pays',
+				'Runs the city from the back booth of a diner',
+				'Settles disputes over dinner, then dessert',
+				'Buys loyalty and rents silence',
+				'Knows which cops take cash and which take favors',
+				'Has a lawyer on retainer for every borough',
+				'Turned a family bakery into an empire',
+				'Never raises a hand, only an eyebrow',
+				'Writes every debt in a little black book',
+				'Owns the casino, the bank and the bank manager',
+				'Hosts the best party in town every New Year\'s Eve'
+			],
+			super: [
+				'Blames the hero for the accident that changed them',
+				'Their powers grow every time they are beaten',
+				'Wants the world to fear what they fear',
+				'Turned a failed experiment into a weapon',
+				'Was the hero\'s best friend, once',
+				'Holds the city hostage once a year, like clockwork',
+				'Believes they are the real hero of the story',
+				'Steals powers and never gives them back',
+				'Hides in plain sight as a public figure',
+				'Builds a new suit after every defeat',
+				'Draws power from every storm in the city',
+				'Was the first test subject and wants revenge',
+				'Wears a mask to hide what the accident left behind',
+				'Can copy any power they touch, for a while',
+				'Built a robot army in an abandoned subway',
+				'Wants to make every person on Earth just like them',
+				'Hacks satellites for fun and for ransom',
+				'Shrinks cities to keep in a glass case',
+				'Was erased from the hero team\'s history',
+				'Thinks heroes are the real danger and has proof'
+			]
+		},
+		label: {
+			mastermind: 'Mastermind',
+			darklord: 'Dark lord',
+			brute: 'Brute',
+			trickster: 'Trickster',
+			crimeboss: 'Crime boss',
+			super: 'Supervillain'
+		}
+	};
+})();
