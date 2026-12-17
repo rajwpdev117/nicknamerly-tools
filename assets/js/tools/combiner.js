@@ -74,7 +74,7 @@
 			var mid = B.slice(0, cB.filter(function (x) { return /[aeiouy]/.test(B.slice(0, x)); })[0] || Math.min(3, B.length));
 			if (mid.length < 2 || mid.length > 4) return;
 			cA.forEach(function (i) {
-				if (!/[aeiouy]/.test(A.slice(0, i))) return;
+				if (i < 2 || !/[aeiouy]/.test(A.slice(0, i))) return;
 				cC.forEach(function (j) {
 					var pre = A.slice(0, i), suf = C.slice(j);
 					var w = pre + mid + suf;
