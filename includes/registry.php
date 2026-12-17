@@ -55,6 +55,8 @@ function nknm_register_tool( $slug, $args ) {
 				'extra'            => array(),
 				'name2_label'      => '',
 				'name2_placeholder' => '',
+				'name3_label'      => '',
+				'name3_placeholder' => '',
 				'rich'             => false,
 				'genders_label'    => '',
 		)

@@ -114,7 +114,7 @@
 				if (len >= 5 && len <= 8) score += 3; else if (len === 9) score += 1; else if (len > 9) score -= 2;
 				var share = Math.min(i / A.length, (B.length - j) / B.length);
 				if (share >= 0.4) score += 2; else if (share >= 0.3) score += 1; else score -= 1;
-				out.push({ name: NKNM.cap(cand), score: score });
+				out.push({ name: NKNM.cap(cand), score: score, pre: pre, suf: suf });
 			}
 		}
 		return out;
@@ -149,6 +149,9 @@
 		var r = Math.random();
 		return list[Math.floor(list.length * r * r)];
 	}
+
+	// Shared with the name combiner, which reuses these blend rules.
+	NKNM.shipKit = { cuts: cuts, blends: blends, firstWord: firstWord, runLen: runLen, isV: isV, BAD: BAD, CLUSTERS: CLUSTERS, pairs: D.pairs };
 
 	NKNM.register('ship', {
 		generate: function (o) {

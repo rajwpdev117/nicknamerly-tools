@@ -44,7 +44,7 @@ function nknm_render_tool( $slug, $atts ) {
 
 	// Styles (3-8) show as one-tap chips; the select stays in the DOM (hidden) as the value holder.
 	$chips = $tool['styles'] && count( $tool['styles'] ) >= 3 && count( $tool['styles'] ) <= 8;
-	$cols  = max( 1, (int) (bool) $tool['name_input'] + (int) (bool) $tool['name2_label'] + (int) (bool) $tool['genders'] + (int) (bool) $tool['extra'] + (int) (bool) $tool['counts'] );
+	$cols  = max( 1, (int) (bool) $tool['name_input'] + (int) (bool) $tool['name2_label'] + (int) (bool) $tool['name3_label'] + (int) (bool) $tool['genders'] + (int) (bool) $tool['extra'] + (int) (bool) $tool['counts'] );
 
 	ob_start();
 	?>
@@ -60,6 +60,12 @@ function nknm_render_tool( $slug, $atts ) {
 				<div class="nknm-field nknm-field--name2">
 					<label for="<?php echo esc_attr( $id ); ?>-name2"><?php echo esc_html( $tool['name2_label'] ); ?></label>
 					<input type="text" id="<?php echo esc_attr( $id ); ?>-name2" name="nknm_name2" maxlength="30" autocomplete="off" spellcheck="false" placeholder="<?php echo esc_attr( $tool['name2_placeholder'] ); ?>">
+				</div>
+			<?php endif; ?>
+			<?php if ( $tool['name3_label'] ) : ?>
+				<div class="nknm-field nknm-field--name3">
+					<label for="<?php echo esc_attr( $id ); ?>-name3"><?php echo esc_html( $tool['name3_label'] ); ?></label>
+					<input type="text" id="<?php echo esc_attr( $id ); ?>-name3" name="nknm_name3" maxlength="30" autocomplete="off" spellcheck="false" placeholder="<?php echo esc_attr( $tool['name3_placeholder'] ); ?>">
 				</div>
 			<?php endif; ?>
 			<?php if ( $tool['styles'] && $chips ) : ?>

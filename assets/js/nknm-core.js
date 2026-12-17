@@ -234,6 +234,7 @@
 		var grid = root.querySelector('.nknm-grid');
 		var nameEl = root.querySelector('[name="nknm_name"]');
 		var name2El = root.querySelector('[name="nknm_name2"]');
+		var name3El = root.querySelector('[name="nknm_name3"]');
 		var styleEl = root.querySelector('[name="nknm_style"]');
 		var genderEl = root.querySelector('[name="nknm_gender"]');
 		var countEl = root.querySelector('[name="nknm_count"]');
@@ -351,6 +352,7 @@
 			return {
 				name: nameEl ? NKNM.cleanName(nameEl.value) : '',
 				name2: name2El ? NKNM.cleanName(name2El.value) : '',
+				name3: name3El ? NKNM.cleanName(name3El.value) : '',
 				style: styleEl ? styleEl.value : '',
 				gender: genderEl ? genderEl.value : '',
 				extra: extraEl ? extraEl.value : ''
@@ -447,6 +449,7 @@ renderTray();
 				if (!a) return;
 				if (nameEl) nameEl.value = '';
 				if (name2El) name2El.value = '';
+				if (name3El) name3El.value = '';
 				generate();
 			});
 		}
