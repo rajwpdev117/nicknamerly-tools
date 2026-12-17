@@ -45,7 +45,7 @@ nknm_register_tool(
 			array( 'The Velvet Glove', '', 'Crime boss · Pays everyone well, which is what scares them' ),
 			array( 'Toxic Wraith', '', 'Supervillain · Turned a failed experiment into a weapon' ),
 			array( 'Celeste Ashcroft, the Curator', '', 'Mastermind · Keeps a file on everyone who has ever said no' ),
-			array( 'Vorrax, Lord of Ash', '', 'Dark lord · Their armies march only at night' ),
+			array( 'Kelrax, Lord of Ash', '', 'Dark lord · Their armies march only at night' ),
 			array( 'Helga the Unbroken', '', 'Brute · Has never lost a fight and never started one fair' ),
 			array( 'Mister Tock', '', 'Trickster · Never tells the same lie twice' ),
 			array( 'The Dockside Queen', '', 'Crime boss · Owns half the docks and all of the judges' ),
