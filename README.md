@@ -33,6 +33,7 @@ Lightweight WordPress plugin behind [Nicknamerly.com](https://nicknamerly.com): 
 | `[name_combiner]` | Name combiner (2 or 3 names; best blends, shared letters, short; shows where each name was cut; made for pet, brand or username; reuses the ship blend rules) |
 | `[villain_name_generator]` | Villain name generator (mastermind, dark lord, brute, trickster, crime boss, supervillain; optional name or word; every name has a one-line villain hook; skips famous villain names) |
 | `[dragon_name_generator]` | Dragon name generator (fire, ice, storm, earth, shadow, ancient, cute; female, male or neutral; name + title or name only; pronunciation and meaning for every epic name; skips famous dragon names) |
+| `[pirate_name_generator]` | Pirate name generator (captain, first mate, crew, funny, ship names; female or male; optional own name; every nickname comes with how it was earned; skips famous pirates and ships) |
 | `[fake_name_generator]` | Fake name generator (realistic, common, uncommon, short, double surname; middle name or initial; US SSA + Census data; names only) |
 | `[discord_server_name_generator]` | Discord server name generator (server type, name shape, optional topic) |
 | `[city_name_generator]` | City name generator (setting: fantasy, medieval, sci-fi, modern US-style, dark fantasy; shape: one word, two words, "City of"; starting letter) |
